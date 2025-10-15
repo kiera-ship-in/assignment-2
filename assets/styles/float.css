@@ -1,0 +1,36 @@
+body {
+            background-image: url(../image.webp);
+        }
+
+        li {
+            float: right;
+            display: inline;
+        }
+
+        li a {
+            padding-right: 20px;
+            padding-right: 1em;
+
+            text-decoration: none;
+        }
+
+        li a:hover {
+            color: black;
+            border: .1em solid blue;
+            border-radius: 2em 2em;
+            background-color: white;
+        }
+
+        img {
+            display: block;
+            margin: auto;
+        }
+
+        .box {
+            width: 32.8%;
+            display: inline-block;
+            box-sizing: border-box;
+            background: #f4f4f4;
+            padding: 20px;
+            margin-bottom: 15px;
+        }

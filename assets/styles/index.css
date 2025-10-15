@@ -1,0 +1,140 @@
+:root {
+  --background-color: "#fff";
+  --light-color: "#F4F5F8";
+  --text-color: "#666";
+  --primary-color: "#2e4ead";
+
+  --font-size-lg: 24px;
+  --font-size-md: 18px;
+  --font-size-base: 16px;
+  --font-size-sm: 12px;
+  --font-size-xs: 10px;
+
+  --border-radius: 10px;
+  --border-radius-rounded: 1000px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: var(--background-color);
+  font-family: "Courier New", Courier, monospace;
+}
+
+.container {
+  width: 100%;
+
+  background-color: var(--light-color);
+
+  padding-top: 4px;
+
+  padding-bottom: 4px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  flex-direction: row;
+
+  overflow: hidden;
+
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  object-fit: fill;
+  margin-left: 20px;
+}
+
+.navigation-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+  margin-right: 20px;
+}
+
+.nav-links {
+  text-decoration: none;
+  font-size: var(--font-size-sm);
+  color: rgb(24, 178, 178);
+  font-weight: 600;
+}
+
+.nav-links:hover {
+  padding: 5px 6px;
+  background-color: orangered;
+  color: #fff;
+  border-radius: var(--border-radius);
+}
+
+main {
+  margin: 0;
+  padding: 0;
+}
+
+.hero-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image-container {
+  width: 100%;
+  height: 80vh;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100vh;
+  object-fit: fill;
+}
+
+.hero-description {
+  position: absolute;
+  left: 10%;
+  z-index: 999;
+}
+
+.hero-title {
+  font-size: 40px;
+  font-weight: bolder;
+  font-family: "Times New Roman", Times, serif;
+  color: orangered;
+}
+
+.hero-subtitle {
+  font-size: var(--font-size-md);
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 600;
+  color: whitesmoke;
+}
+
+.overlay {
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0.2, 0.3, 0.5, 0.4);
+  opacity: 0.5;
+  filter: blur(1);
+}
+
+.overlay:hover {
+  background-color: rgba(0.2, 0.3, 0.5, 0.6);
+  opacity: 0.6;
+  filter: blur(1);
+  cursor: pointer;
+  transition: all ease-in-out;
+  transition-delay: 0.5s;
+  transition-duration: 1ms;
+}
